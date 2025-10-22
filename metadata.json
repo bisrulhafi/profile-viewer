@@ -1,0 +1,5 @@
+{
+  "name": "Profile Management App",
+  "description": "A simple and elegant web application to create, view, edit, and delete user profiles. Manage your contact entries with ease in a clean, modern interface.",
+  "requestFramePermissions": []
+}
